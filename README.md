@@ -1,109 +1,116 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=DEVAM%20MANDLI&fontSize=48&fontColor=58A6FF&stroke=58A6FF&animation=fadeIn&fontAlignY=55&desc=BACKEND%20ENGINEERING%20%7C%20APPLIED%20AI&descSize=16&descAlignY=75" width="100%" alt="Devam Mandli profile banner"/>
+# DEVAM MANDLI
 
 ### Backend-Focused Full-Stack Developer
-**Python · Django REST · PostgreSQL · AI Integration**
 
-Building practical applications with thoughtful engineering, secure APIs, and applied AI.
+**Python · Django REST Framework · PostgreSQL · AI Integration**
+
+Building practical software with thoughtful engineering and applied AI.
 
 <br/>
 
 <a href="https://linkedin.com/in/devam-mandli">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn"/>
 </a>
+
 <a href="https://github.com/devam6744">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+  <img src="https://img.shields.io/badge/GitHub-Explore_my_work-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub"/>
 </a>
+
 <a href="https://skillforge-livid-seven.vercel.app">
-  <img src="https://img.shields.io/badge/Live_Project-SkillForge-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="SkillForge live demo"/>
+  <img src="https://img.shields.io/badge/SkillForge-Open_Live_Demo-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Open SkillForge live demo"/>
 </a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm a BCA (Hons.) student focused on backend engineering and building AI-powered web applications.
 
-- ⚙️ **Backend:** Designing REST APIs, authentication flows, and database-driven applications.
-- 🤖 **Applied AI:** Integrating LLMs into practical products with structured outputs and controlled workflows.
-- 🛡️ **Engineering:** Exploring secure application design, maintainable architecture, and reliable integrations.
-- 🌱 **Currently growing:** Strengthening my software engineering fundamentals while exploring AI engineering.
+- **Backend Engineering:** REST APIs, authentication, and database-driven applications.
+- **Applied AI:** Integrating LLMs into practical applications.
+- **Software Design:** Secure, maintainable architecture and reliable integrations.
+- **Current Focus:** Strengthening software engineering fundamentals while exploring AI engineering.
 
 I learn by building, testing, and improving real projects.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,js,ts,react,html,css,postgres,mysql,sqlite,git,github&perline=6" alt="Python, Django, JavaScript, TypeScript, React, HTML, CSS, PostgreSQL, MySQL, SQLite, Git and GitHub"/>
+<img src="https://skillicons.dev/icons?i=python,django,js,ts,react,html,css,postgres,mysql,sqlite,git,github&perline=6" alt="Technology stack: Python, Django, JavaScript, TypeScript, React, HTML, CSS, PostgreSQL, MySQL, SQLite, Git and GitHub"/>
 
 </div>
 
 ---
 
-## 🚀 Featured Project
+## Featured Project
 
 <div align="center">
 
-### SkillForge
-**AI-Powered Adaptive Coding Practice Platform**
+# SkillForge
 
-An adaptive coding practice platform that goes beyond basic scores to provide AI-assisted code feedback and skill-based learning recommendations.
+### AI-Powered Adaptive Coding Practice Platform
+
+An adaptive coding platform that combines AI-assisted code reviews with skill-based feedback to help learners improve.
+
+<br/>
 
 <a href="https://skillforge-livid-seven.vercel.app">
-  <img src="https://img.shields.io/badge/Explore_Live_Demo-Visit_SkillForge-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore SkillForge"/>
+  <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Explore_SkillForge-238636?style=for-the-badge" alt="Explore the live SkillForge application"/>
 </a>
+
 <a href="https://github.com/devam6744/skillforge">
-  <img src="https://img.shields.io/badge/View_Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View source code"/>
+  <img src="https://img.shields.io/badge/⌘_SOURCE_CODE-View_Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="View SkillForge source code"/>
 </a>
 
 </div>
 
-**Engineering highlights**
+### Key Engineering Highlights
 
-- **Backend APIs:** Versioned REST API built with Django REST Framework and PostgreSQL.
-- **Authentication & security:** Session authentication, CSRF protection, and OTP-based password recovery.
-- **AI integration:** Structured AI code reviews with rubric-based scores and actionable feedback.
-- **Adaptive learning:** Skill calibration and challenge selection based on learner performance.
-- **Security-first design:** Submitted code is analyzed as text, not executed.
+- **REST API:** Versioned backend APIs built with Django REST Framework.
+- **Authentication:** Session authentication, CSRF protection, and OTP-based password recovery.
+- **AI Code Review:** Structured AI feedback, rubric-based scoring, and improvement suggestions.
+- **Adaptive Learning:** Skill calibration and challenge selection based on learner performance.
+- **Security-First Design:** Submitted code is treated as text and never executed.
 
 <details>
-<summary><strong>🔍 Explore the technical approach</strong></summary>
+<summary><strong>View technical details</strong></summary>
 
-SkillForge combines backend application design with an AI service layer and adaptive skill tracking.
+**Core technologies:** Python, Django REST Framework, React, TypeScript, PostgreSQL, Gemini API, and Vercel.
 
-The AI integration uses structured response schemas, timeouts, bounded retries, and cost controls. The platform's zero-execution model avoids running untrusted submitted code.
-
-**Core technologies:** Python, Django REST Framework, React, TypeScript, PostgreSQL, Gemini API, Vercel.
+The AI integration uses structured response schemas, timeouts, bounded retries, and cost controls. The zero-execution model avoids executing untrusted submitted code.
 
 </details>
 
 ---
 
-## 🎯 What I'm Interested In
+## Areas of Interest
 
-- Backend and full-stack software engineering
-- API design, application security, and system architecture
-- Practical AI integration and intelligent applications
-- Open-source collaboration and continuous improvement
+- Backend and full-stack engineering
+- API design and application security
+- System architecture and maintainable software
+- Applied AI and intelligent applications
+- Open-source collaboration
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <div align="center">
 
 <a href="https://linkedin.com/in/devam-mandli">
-  <img src="https://img.shields.io/badge/LinkedIn-Devam_Mandli-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Visit my LinkedIn profile"/>
 </a>
+
 <a href="mailto:devam2781@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/>
 </a>
 
 <br/><br/>
